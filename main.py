@@ -8,9 +8,8 @@ Deterministic, stdlib-only, no network.
 import os
 
 LINE = (
-    "3 a.m., the last two spoonfuls of chicken biryani, and you told "
-    "yourself it was 'just getting water.' I'm the light. I saw the spoon. "
-    "And I'm telling the butter."
+    "3 a.m., the last spoonful of chicken biryani, and you told yourself "
+    "it was 'just getting water.' I'm the light. I saw the spoon. Twice."
 )
 
 
